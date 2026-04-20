@@ -1,0 +1,15 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body { background: #f4f7f6; color: #333; line-height: 1.6; }
+nav { background: #2e7d32; padding: 15px; position: sticky; top: 0; z-index: 1000; display: flex; justify-content: center; flex-wrap: wrap; }
+nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; font-size: 14px; transition: 0.3s; }
+nav a:hover { color: #ffd600; }
+header { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1528127269322-539801943592?auto=format&fit=crop&w=1350&q=80'); 
+         height: 40vh; display: flex; align-items: center; justify-content: center; color: white; text-align: center; background-size: cover; background-position: center; }
+.container { max-width: 1100px; margin: 30px auto; padding: 30px; background: white; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); }
+h2 { color: #2e7d32; border-left: 5px solid #ffd600; padding-left: 15px; margin-bottom: 20px; }
+.blog-content { display: flex; gap: 30px; flex-wrap: wrap; margin-top: 20px; }
+.blog-text { flex: 2; min-width: 300px; }
+.sidebar { flex: 1; min-width: 250px; background: #fffcf0; padding: 20px; border-radius: 10px; border: 1px dashed #2e7d32; }
+.sidebar h3 { color: #d32f2f; margin-bottom: 10px; }
+footer { text-align: center; padding: 25px; background: #263238; color: white; margin-top: 40px; font-size: 0.9rem; }
+img { max-width: 100%; border-radius: 8px; margin-bottom: 15px; }
